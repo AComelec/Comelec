@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>COMELEC – Électricité, Rénovation, Télécom (Metz)</title>
+  <meta name="description" content="COMELEC : électricité générale, rénovation d’habitation (électricité & plomberie), GPS, fibre, antennes et vidéosurveillance. Devis rapide à Metz et alentours." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barre de navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <strong class="brand">COMELEC</strong>
+      <div class="nav-links">
+        <a href="#services">Nos activités</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero / Accroche -->
+  <header class="hero">
+    <div class="container">
+      <h1>Électricité • Rénovation • Télécom</h1>
+      <p class="subtitle">
+        Travaux d’électricité générale, rénovation complète (électricité & plomberie), GPS, fibre, antennes et vidéosurveillance.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="tel:+33618439882">📞 Appeler maintenant</a>
+        <a class="btn outline" href="mailto:comelec57070@gmail.com">✉️ Écrire un e-mail</a>
+        <a class="btn link" href="#services">Voir les activités ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <main>
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Nos activités</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Travaux d’électricité générale</h3>
+            <p>
+              Pour maisons, appartements, studios, hangars et locaux pro : installation complète, mise aux normes, tableaux,
+              prises, interrupteurs, éclairage intérieur/extérieur, maintenance et dépannage.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Rénovation d’habitation</h3>
+            <p>
+              Modernisation de logements, aménagement intérieur, évacuation des anciens meubles, travaux électriques et
+              plomberie complète (chauffage, radiateurs, gaz, réseaux d’eau et évacuations), avec intégration de solutions
+              domotiques pour un habitat moderne, fonctionnel et confortable.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>GPS, Fibre, Antennes & Vidéosurveillance</h3>
+            <p>
+              Installation, configuration et maintenance de systèmes GPS, réseaux fibre, antennes (TV/paraboles/Wi-Fi)
+              et caméras de sécurité. Câblage soigné, connectivité fiable et surveillance à distance.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>À propos de nous</h2>
+        <p>
+          COMELEC est une entreprise basée à Metz, spécialisée en électricité générale, rénovation d’habitation et télécommunications.
+          Nous accompagnons particuliers et professionnels du diagnostic à la mise en service, avec un travail propre, conforme aux normes
+          et des délais tenus.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contactez-nous</h2>
+        <div class="contact-grid">
+          <div>
+            <p>📞 <a href="tel:+33618439882">06 18 43 98 82</a></p>
+            <p>✉️ <a href="mailto:comelec57070@gmail.com">comelec57070@gmail.com</a></p>
+            <p>📍 29 Rue de Sarre, 57070 Metz</p>
+          </div>
+
+          <!-- Formulaire prêt pour connexion ultérieure -->
+          <form class="contact-form" action="#" method="POST">
+            <label>Nom</label>
+            <input type="text" name="nom" required />
+
+            <label>Email</label>
+            <input type="email" name="email" required />
+
+            <label>Message</label>
+            <textarea name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn primary" disabled title="Activation à venir">Envoyer (bientôt actif)</button>
+            <p class="hint">Le formulaire sera activé plus tard (envoi direct vers votre email).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container small">
+      <p>© <span id="year"></span> Comelec — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script>
+    // Année automatique
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
